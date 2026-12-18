@@ -35,7 +35,7 @@ export const socialLinks: SocialLink[] = [
   {
     id: "instagram",
     name: "Instagram",
-    url: "https://www.instagram.com/acm_nus?fqnt=ZWFndGM1bWd5Yjgw",
+    url: "https://www.instagram.com/acm.nus?utm_source=qr&evlk=MThpazd6ZXVvamdiNw==",
     handle: "@acm_nus",
     description: "Follow our activities on Instagram",
     descriptionFa: "گزارش تصویری رویدادها و فعالیت‌ها",
